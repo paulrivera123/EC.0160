@@ -1,0 +1,14 @@
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\bin\Debug\Datacliente.dll.config
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\bin\Debug\Datacliente.dll
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\bin\Debug\Datacliente.pdb
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\bin\Debug\EntityFramework.dll
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\bin\Debug\EntityFramework.xml
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\obj\Debug\Datacliente.csproj.AssemblyReference.cache
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\obj\Debug\Datacliente.csproj.CoreCompileInputs.cache
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\obj\Debug\Dataclie.4DB9FE84.Up2Date
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\obj\Debug\Datacliente.dll
+C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Datacliente\obj\Debug\Datacliente.pdb
