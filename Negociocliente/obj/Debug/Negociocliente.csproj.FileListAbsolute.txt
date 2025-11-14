@@ -10,3 +10,15 @@ C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Negociocliente\obj\Debug\Negoci
 C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Negociocliente\obj\Debug\Negocioc.8D97975F.Up2Date
 C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Negociocliente\obj\Debug\Negociocliente.dll
 C:\Users\Paul\Desktop\EC0160RIV\EC0160RIV\EC0160\Negociocliente\obj\Debug\Negociocliente.pdb
+C:\Users\Paul\Desktop\EC0160FINAL\EC0160RIV\EC0160\Negociocliente\bin\Debug\Negociocliente.dll
+C:\Users\Paul\Desktop\EC0160FINAL\EC0160RIV\EC0160\Negociocliente\bin\Debug\Negociocliente.pdb
+C:\Users\Paul\Desktop\EC0160FINAL\EC0160RIV\EC0160\Negociocliente\bin\Debug\Datacliente.dll
+C:\Users\Paul\Desktop\EC0160FINAL\EC0160RIV\EC0160\Negociocliente\bin\Debug\EntityFramework.dll
+C:\Users\Paul\Desktop\EC0160FINAL\EC0160RIV\EC0160\Negociocliente\bin\Debug\Datacliente.pdb
+C:\Users\Paul\Desktop\EC0160FINAL\EC0160RIV\EC0160\Negociocliente\bin\Debug\Datacliente.dll.config
+C:\Users\Paul\Desktop\EC0160FINAL\EC0160RIV\EC0160\Negociocliente\bin\Debug\EntityFramework.xml
+C:\Users\Paul\Desktop\EC0160FINAL\EC0160RIV\EC0160\Negociocliente\obj\Debug\Negociocliente.csproj.AssemblyReference.cache
+C:\Users\Paul\Desktop\EC0160FINAL\EC0160RIV\EC0160\Negociocliente\obj\Debug\Negociocliente.csproj.CoreCompileInputs.cache
+C:\Users\Paul\Desktop\EC0160FINAL\EC0160RIV\EC0160\Negociocliente\obj\Debug\Negocioc.8D97975F.Up2Date
+C:\Users\Paul\Desktop\EC0160FINAL\EC0160RIV\EC0160\Negociocliente\obj\Debug\Negociocliente.dll
+C:\Users\Paul\Desktop\EC0160FINAL\EC0160RIV\EC0160\Negociocliente\obj\Debug\Negociocliente.pdb
